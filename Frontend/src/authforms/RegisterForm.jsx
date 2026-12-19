@@ -219,7 +219,7 @@ function RegisterForm() {
       )}
 
       <button type="submit" className="register-submit-button">
-        Validate preview form
+        Submit
       </button>
     </form>
   );

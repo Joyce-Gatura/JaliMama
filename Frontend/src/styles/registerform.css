@@ -2,12 +2,14 @@
   display: flex;
   flex-direction: column;
   gap: 18px;
+  
 }
 
 .register-field {
   display: flex;
   flex-direction: column;
   gap: 8px;
+  
 }
 
 .register-field label {
@@ -118,7 +120,7 @@
   border: none;
   border-radius: var(--radius-sm);
   background: var(--color-primary);
-  color: var(--color-white);
+  color: var(--color-black);
   font-size: 14px;
   font-weight: 700;
   cursor: pointer;
@@ -128,6 +130,7 @@
 .register-submit-button:hover {
   background: var(--color-primary-dark);
   transform: translateY(-1px);
+  color: var(--color-white);
 }
 
 .register-submit-button:focus-visible,

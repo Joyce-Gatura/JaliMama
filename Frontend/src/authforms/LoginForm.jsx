@@ -101,7 +101,7 @@ function LoginForm() {
         type="submit"
         className="login-submit-button"
       >
-        Sign In
+        Login
       </button>
 
     </form>

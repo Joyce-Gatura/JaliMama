@@ -95,6 +95,7 @@
 
 .login-submit-button:hover:not(:disabled) {
   background: var(--color-primary-dark);
+  color: var(--color-white);
 }
 
 .login-submit-button:disabled {

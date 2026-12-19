@@ -5,26 +5,24 @@ import "../styles/login.css";
 function Login() {
   return (
     <div className="login-page">
+
+
+
       <div className="login-container">
 
 
         {/* Right Section */}
         <section className="login-form-section">
           <div className="login-form-wrapper">
+
             <div className="login-mobile-brand">
-              <Link to="/" className="login-brand">
-                {/* <span className="login-brand-icon">JM</span> */}
-                <span>Jali Mama</span>
-              </Link>
+
+              <h2>JaliMama</h2>
+              
+              
             </div>
 
-            <div className="login-heading">
-              <h2>Welcome Back</h2>
-              <p>
-                Sign-in is not connected in this preview. Do not enter a
-                real password.
-              </p>
-            </div>
+           
 
             <LoginForm />
 
@@ -33,9 +31,7 @@ function Login() {
               <Link to="/register"> Create Account</Link>
             </div>
 
-            <div className="login-security-note">
-              Account services and secure sessions are not available yet.
-            </div>
+           
           </div>
         </section>
 

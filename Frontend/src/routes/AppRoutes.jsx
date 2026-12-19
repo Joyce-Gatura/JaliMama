@@ -2,7 +2,7 @@
 import { lazy, Suspense } from "react";
 import { Route, Routes } from "react-router-dom";
 
-const LandPage = lazy(() => import("../publicpage/LandPage"));
+// const LandPage = lazy(() => import("../publicpage/LandPage"));
 const Login = lazy(() => import("../authpages/Login"));
 const Register = lazy(() => import("../authpages/Register"));
 const ForgotPassword = lazy(() => import("../authpages/ForgotPassword"));
@@ -42,8 +42,8 @@ function AppRoutes() {
     >
       <Routes>
         {/* Public Routes */}
-        <Route path="/" element={<LandPage />} />
-        <Route path="/login" element={<Login />} />
+        {/* <Route path="/" element={<LandPage />} /> */}
+        <Route path="/" element={<Login />} />
         <Route path="/register" element={<Register />} />
         <Route path="/forgot-password" element={<ForgotPassword />} />
         <Route path="/reset-password" element={<ResetPassword />} />

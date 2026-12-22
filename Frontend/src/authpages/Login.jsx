@@ -29,7 +29,12 @@ function Login() {
             <div className="login-register">
               Don't have an account?
               <Link to="/register"> Create Account</Link>
+
+              
             </div>
+            <Link to="/dashboard" className="login-register">
+              <p>Go to Dashboard</p>
+            </Link>
 
            
           </div>
